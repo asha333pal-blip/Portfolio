@@ -6,9 +6,10 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          B.Tech Computer Science Engineering student with a strong foundation
+          in Data Structures &amp; Algorithms using C++ and hands-on experience
+          building full-stack web applications with JavaScript, Node.js,
+          Express.js, MongoDB, and EJS.
         </p>
       </div>
     </div>

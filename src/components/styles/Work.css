@@ -85,6 +85,22 @@
 .work-info > p {
   width: 90%;
 }
+.work-desc {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-top: 8px !important;
+}
+.work-links {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+.work-links a {
+  font-size: 13px;
+  color: var(--accentColor);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .work-image {
   display: flex;
   width: 100%;
@@ -92,6 +108,8 @@
 }
 .work-image-in {
   position: relative;
+  display: block;
+  width: 100%;
 }
 .work-link {
   position: absolute;
@@ -126,6 +144,10 @@
   object-fit: cover;
 }
 .work-image img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
   max-width: 100%;
   max-height: 350px;
 }
